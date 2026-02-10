@@ -12,6 +12,8 @@ def main():
     df_players_raw = extract(Config.RAW_PLAYERS_PATH)
     df_scores_raw = extract(Config.RAW_SCORES_PATH)
     
+
+    
     # 2. Transformation [cite: 112]
     print("Nettoyage des données...")
     df_players_clean = transform_players(df_players_raw)
