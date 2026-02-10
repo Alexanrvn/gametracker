@@ -2,14 +2,21 @@ import pandas as pd
 import numpy as np
 
 def transform_players(df):
-    """Nettoie les profils des joueurs[cite: 113]."""
-    df = df.drop_duplicates(subset=['player_id']) # Problème 1 [cite: 34]
-    df['username'] = df['username'].astype(str).str.strip() # Problème 4 [cite: 37]
+    """Nettoie les profils des joueurs et supprime les doublons réels."""
     
-    # Problème 3 : Formats de dates variés [cite: 36]
+    # ÉTAPE A : Nettoyer les espaces PARASITES d'abord (Problème n°4)
+    # On le fait avant les doublons pour que " NightWolf " devienne "NightWolf"
+    df['username'] = df['username'].astype(str).str.strip()
+    
+    # ÉTAPE B : Supprimer les DOUBLONS (Problème n°1)
+    # Note : On utilise 'username' et 'email' car dans ton fichier, 
+    # les doublons ont des player_id différents (ex: ID 4 et ID 15)
+    df = df.drop_duplicates(subset=['username', 'email'], keep='first')
+    
+    # ÉTAPE C : Gérer les DATES (Problème n°3)
     df['registration_date'] = pd.to_datetime(df['registration_date'], errors='coerce')
     
-    # Problème 2 : Emails sans @ [cite: 35]
+    # ÉTAPE D : Gérer les EMAILS invalides (Problème n°2)
     df.loc[~df['email'].astype(str).str.contains('@', na=False), 'email'] = None
     
     return df
