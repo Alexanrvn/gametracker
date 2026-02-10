@@ -32,6 +32,7 @@ services:
       DB_NAME: etl_db
       DB_USER: etl_user
       DB_PASSWORD: etl_pass
+    command: bash ./scripts/run_pipeline.sh
     depends_on:
       db:
         condition: service_healthy
