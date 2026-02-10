@@ -1,32 +1,37 @@
-=======
-GAMETRACKER
-====
-Rapport de synthèse généré le 2026-02-10 10:05:06
+==========================================
+         GAMETRACKER - DASHBOARD          
+==========================================
+Rapport généré le : 10/02/2026 à 10:10:34
 
-Statistiques générales
-Nombre de joueurs : 25
-Nombre de scores : 36
-Nombre de jeux : 3
+--- INDICATEURS CLÉS ---
+• Communauté : 23 joueurs enregistrés
+• Niveau moyen des joueurs : 39.7
+• Activité : 34 sessions de jeu
+• Temps de jeu total : 1304 minutes (21.7 heures)
 
-Top 5 des meilleurs scores
-1. DarkPhoenix | SpaceInvaders | 22500
-2. DragonSlayer99 | SpaceInvaders | 21000
-3. QuantumLeap | SpaceInvaders | 20200
-4. FrostBite | SpaceInvaders | 19400
-5. CyberNinja | SpaceInvaders | 18500
+--- TOP 5 PERFORMANCES ---
+1. DarkPhoenix     | SpaceInvaders   | Score: 22500
+2. DragonSlayer99  | SpaceInvaders   | Score: 21000
+3. QuantumLeap     | SpaceInvaders   | Score: 20200
+4. FrostBite       | SpaceInvaders   | Score: 19400
+5. CyberNinja      | SpaceInvaders   | Score: 18500
 
-Score moyen par jeu
-SpaceInvaders : 15850.0
-TetrisUltra : 8030.0
-MarioKart : 8640.0
+--- ANALYSE PAR JEU ---
+Jeu             | Sessions | Score Moy. | Durée Moy.
+-------------------------------------------------------
+SpaceInvaders   | 16       | 15850.0    | 46.3 min
+TetrisUltra     | 10       | 8030.0     | 34.7 min
+MarioKart       | 8        | 8662.5     | 27.0 min
 
-Joueurs par pays
-France : 15
-Belgique : 4
-Suisse : 3
-Canada : 3
+--- RÉPARTITION GÉOGRAPHIQUE ---
+• France       : 13 joueurs
+• Belgique     : 4 joueurs
+• Suisse       : 3 joueurs
+• Canada       : 3 joueurs
 
-Sessions par plateforme
-PC : 19
-Console : 12
-Mobile : 5
+--- UTILISATION DES PLATEFORMES ---
+• PC           : 19 sessions
+• Console      : 10 sessions
+• Mobile       : 5 sessions
+
+==========================================
